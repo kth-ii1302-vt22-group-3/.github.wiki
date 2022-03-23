@@ -2,6 +2,14 @@
 
 KTH Course: II1302 Projects and Project Methods
 
+This is the repository for documents created within the course [II1302 Projects and Project Methods](https://www.kth.se/student/kurser/kurs/II1302) at KTH.
+This wiki tab will contain pages for vision, requirements, architecture, design & implementation, and testing documents.
+The vision page will describe what we want to accomplish within our project.
+The requirements page will describe what is needed for the vision of the project.
+The architecture page will briefly describe the different components and how they are connected to each other.
+The design and implementation page describes some of the development standards and rules by the development team.
+The testing page describes how we have validated the code in this project.
+
 **Group members**:
 <div>Arif Jehda-Oh (<a href="github.com/arifjehoh/">arifjehoh</a>)</div>
 <div>Caroline Gross Liljenström (<a href="github.com/carrogross/">carrogross</a>)</div>
