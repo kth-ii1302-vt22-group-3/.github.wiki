@@ -11,3 +11,8 @@ KTH Course: II1302 Projects and Project Methods
 <div>Wilhelm Nordgren (<a href="github.com/WilleNord/">WilleNord</a>)</div>
 
 ## Pages
+1. [Vision](https://github.com/kth-ii1302-vt22-group-3/README/wiki/1-Vision)
+2. [Requirements](https://github.com/kth-ii1302-vt22-group-3/README/wiki/2-Requirements)
+3. [Architecture](https://github.com/kth-ii1302-vt22-group-3/README/wiki/3-Architecture)
+4. [Design & Implementation](https://github.com/kth-ii1302-vt22-group-3/README/wiki/4-Design-and-Implementation)
+5. [Testing](https://github.com/kth-ii1302-vt22-group-3/README/wiki/5-Testing)
