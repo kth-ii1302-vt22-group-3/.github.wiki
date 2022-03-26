@@ -4,6 +4,7 @@
 
 ## Product Overview
 **Hardware equipment**: ST Micro Electronics (STM) with humidity sensor.
+
 **Software**: Javascript, React JS, Node.JS, Express.js, PostgreSQL, Heroku 
 
 ## Iteration plan
