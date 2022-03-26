@@ -11,12 +11,12 @@ The design and implementation page describes some of the development standards a
 The testing page describes how we have validated the code in this project.
 
 **Group members**:
-<div>Arif Jehda-Oh (<a href="github.com/arifjehoh/">arifjehoh</a>)</div>
-<div>Caroline Gross Liljenström (<a href="github.com/carrogross/">carrogross</a>)</div>
-<div>Gustav Normelli (<a href="github.com/Gnormelli/">Gnormelli</a>)</div>
-<div>Jesper Jansson (<a href="github.com/PalmerEldritch/">PalmerEldritch</a>)</div>
-<div>Natasha Donner (<a href="github.com/Natashlab/">Natashlab</a>)</div>
-<div>Wilhelm Nordgren (<a href="github.com/WilleNord/">WilleNord</a>)</div>
+<div>Arif Jehda-Oh (<a href="https://github.com/arifjehoh/">arifjehoh</a>)</div>
+<div>Caroline Gross Liljenström (<a href="https://github.com/carrogross/">carrogross</a>)</div>
+<div>Gustav Normelli (<a href="https://github.com/Gnormelli/">Gnormelli</a>)</div>
+<div>Jesper Jansson (<a href="https://github.com/PalmerEldritch/">PalmerEldritch</a>)</div>
+<div>Natasha Donner (<a href="https://github.com/Natashlab/">Natashlab</a>)</div>
+<div>Wilhelm Nordgren (<a href="https://github.com/WilleNord/">WilleNord</a>)</div>
 
 ## Pages
 1. [Vision](https://github.com/kth-ii1302-vt22-group-3/README/wiki/1-Vision)
