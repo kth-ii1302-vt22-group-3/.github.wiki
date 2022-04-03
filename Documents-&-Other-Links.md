@@ -29,3 +29,7 @@ https://docs.google.com/spreadsheets/d/17kE7tUG8vbLP7PMuJTN_ihjmSXsWuat5/edit#gi
 
 ### Time Reporting to Examiner
 https://docs.google.com/spreadsheets/d/1FOSQQbqxlKQnNlgwO_Ryx2ej8BllPFhmTXAg9h0HfwY/edit#gid=891955315
+
+### Assignments Deadlines
+https://canvas.kth.se/courses/31166/assignments
+
