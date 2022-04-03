@@ -1,0 +1,31 @@
+# Documents & other links
+
+## Documents 
+
+### Vision
+https://docs.google.com/document/d/1OBW36KN6-4BQBYUhIrJsCLajsyaiZiV4/edit
+
+### Project Definition
+https://docs.google.com/document/d/1gtGhOxMrKwFvkH-K6jAIPi4teC56Vkbc/edit
+
+### Architecture Description
+
+### Development Plan
+ 
+### Test cases
+
+### Final report
+
+## Other Links
+
+### Google Drive
+https://drive.google.com/drive/folders/1JADSL3ywTuTBpeNeP2RLNHz4d4-LChG2
+
+### Lucid Chart
+https://lucid.app/documents#/documents?folder_id=288631821
+
+### GANTT overview
+https://docs.google.com/spreadsheets/d/17kE7tUG8vbLP7PMuJTN_ihjmSXsWuat5/edit#gid=532970011
+
+### Time Reporting to Examiner
+https://docs.google.com/spreadsheets/d/1FOSQQbqxlKQnNlgwO_Ryx2ej8BllPFhmTXAg9h0HfwY/edit#gid=891955315
