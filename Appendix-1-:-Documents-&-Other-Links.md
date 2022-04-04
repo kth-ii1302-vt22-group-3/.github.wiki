@@ -31,6 +31,9 @@ https://docs.google.com/spreadsheets/d/17kE7tUG8vbLP7PMuJTN_ihjmSXsWuat5/edit#gi
 ### Time Reporting to Examiner
 https://docs.google.com/spreadsheets/d/1FOSQQbqxlKQnNlgwO_Ryx2ej8BllPFhmTXAg9h0HfwY/edit#gid=891955315
 
+### Planned meetings to Examiner
+https://docs.google.com/spreadsheets/d/1cqU9TRzWunGSX5-5WOwDopO7MF3h_m8O/edit#gid=1962859716
+
 ### Assignments Deadlines
 https://canvas.kth.se/courses/31166/assignments
 
