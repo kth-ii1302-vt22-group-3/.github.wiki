@@ -9,9 +9,11 @@ https://docs.google.com/document/d/1OBW36KN6-4BQBYUhIrJsCLajsyaiZiV4/edit
 https://docs.google.com/document/d/1gtGhOxMrKwFvkH-K6jAIPi4teC56Vkbc/edit
 
 ### Architecture Description
-https://docs.google.com/document/d/1kBoPTnyNXs4REhlKNCUMcGx0bzu4FFnr/edit?usp=sharing&ouid=109978824664498195837&rtpof=true&sd=true
+https://docs.google.com/document/d/1qWxlf8CZSOI9WPIOUhRl00hWqatTVfmSBeloUjv8gbQ/edit?usp=sharing
+
 ### Development Plan
- 
+https://docs.google.com/document/d/1ohpkssQcz4p5tlm4nw83z-U3MgtA99p5/edit?usp=sharing&ouid=109978824664498195837&rtpof=true&sd=true
+
 ### Test cases
 
 ### Final report
