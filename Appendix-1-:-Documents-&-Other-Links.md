@@ -27,6 +27,9 @@ https://drive.google.com/drive/folders/1JADSL3ywTuTBpeNeP2RLNHz4d4-LChG2
 ### Lucid Chart
 https://lucid.app/documents#/documents?folder_id=288631821
 
+Alpha states
+https://lucid.app/lucidchart/8f2abcec-a4fc-49c3-9c95-85b1092bbfd8/edit?page=0_0&invitationId=inv_96056cf5-4ec1-467e-a58b-8bb0cc191eca#
+
 ### GANTT overview
 https://docs.google.com/spreadsheets/d/17kE7tUG8vbLP7PMuJTN_ihjmSXsWuat5/edit#gid=532970011
 
